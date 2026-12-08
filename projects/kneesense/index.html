@@ -1,17 +1,93 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>KneeSense | Faieq Shafiq</title><style>
-:root{--ink:#142334;--muted:#526779;--line:#dce5eb;--accent:#116b77;--bg:#f5f8fa}
-*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}a{color:var(--accent)}main,nav{max-width:1080px;margin:auto;padding:0 28px}header{background:#fff;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;padding-top:15px;padding-bottom:15px}nav strong{font-size:17px}nav span{font-size:13px;color:var(--muted)}.hero{padding:60px 0 34px}.eyebrow{font-size:12px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(32px,5vw,54px);line-height:1.12;letter-spacing:-1.6px;margin:12px 0 18px;max-width:870px}h2{font-size:25px;line-height:1.25;letter-spacing:-.4px;margin:0 0 14px}h3{font-size:18px;margin:0 0 8px}p{margin:0 0 16px}.intro{font-size:19px;color:var(--muted);max-width:850px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}.tags span{background:#e7f1f2;color:#245861;padding:4px 10px;border-radius:5px;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 28px}.stat,.panel,figure{background:#fff;border:1px solid var(--line);border-radius:12px}.stat{padding:20px}.stat strong{display:block;color:var(--accent);font-size:31px;letter-spacing:-1px;line-height:1.2}.stat span{display:block;color:var(--muted);font-size:13px;margin-top:6px}.panel{padding:28px;margin:0 0 20px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:24px}ul{margin:10px 0 0;padding-left:22px}li{margin-bottom:7px}figure{margin:0 0 18px;padding:18px;overflow:hidden}figure img{display:block;width:100%;height:auto;object-fit:contain}figcaption{color:var(--muted);font-size:13px;padding:10px 3px 0}.results{margin:30px 0 16px}.demo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.demo figure{max-width:520px}.note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:17px;margin-bottom:35px}footer{padding:0 0 40px;color:var(--muted);font-size:13px}@media(max-width:680px){main,nav{padding-left:18px;padding-right:18px}.stats,.twocol,.demo{grid-template-columns:1fr}.hero{padding-top:32px}.panel{padding:20px}}
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title>KneeSense | Faieq Shafiq</title>
+    <link rel="stylesheet" href="../../style.css?v=4">
+  </head>
+  <body class="project-page">
+    <header>
+      <nav>
+        <strong>
+          <a href="../../index.html">← Faieq Shafiq / Portfolio</a>
+        </strong>
+        <span>True North · BECU BioDesign</span>
+      </nav>
+    </header>
+    <main>
 
-figure.photo img{max-height:470px;width:auto;max-width:100%;margin:auto} .pipeline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0}.pipeline span{padding:10px 12px;background:#e7f1f2;border-radius:6px;font-size:13px;font-weight:600}.pipeline b{color:var(--accent)}.full img{max-height:600px;object-fit:contain}.label img{image-rendering:auto;width:100%;max-width:740px;margin:auto}
-.hero img{width:104px;height:auto;float:right;margin:0 0 16px 16px}.pipeline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0}.pipeline span{padding:10px 12px;background:#e7f1f2;border-radius:6px;font-size:13px;font-weight:600}.pipeline b{color:var(--accent)}</style></head>
-<body><header><nav><strong><a href="../../index.html" style="text-decoration:none;color:inherit">← Faieq Shafiq / Portfolio</a></strong><span>True North · BECU BioDesign</span></nav></header><main>
-<section class="hero"><div class="eyebrow">Featured project · Software team · 2026</div><img alt="KneeSense project logo" loading="lazy" src="images/figure-1.png"/><h1>KneeSense: ACL rehabilitation monitoring</h1><p class="intro">A wearable rehabilitation system designed to combine muscle activation and motion sensing with a clinician-facing dashboard to support objective assessment of exercise performance during ACL recovery.</p><div class="tags"><span>Python</span><span>PyTorch / nnU-Net</span><span>Flask</span><span>HTML/CSS/JavaScript</span><span>EMG / IMU</span></div></section>
-<section class="stats"><div class="stat"><strong>85%</strong><span>Validation Dice score reported for the ML prototype</span></div><div class="stat"><strong>3</strong><span>Muscle groups targeted for EMG sensing</span></div><div class="stat"><strong>2</strong><span>Clinician and patient interfaces</span></div></section>
-<section class="panel"><h2>Project overview</h2><p>During late-stage ACL rehabilitation, assessments of movement quality and muscle symmetry often rely on brief clinical observations. Our multidisciplinary team designed KneeSense as an undergraduate biomedical design competition project to provide more quantitative feedback for physiotherapists. The intended system combines surface EMG and IMU sensing, signal analysis, and exercise progress visualization.</p><h3>My role — software team member</h3><p>My focus was the software side of the project: the clinician-facing dashboard, exercise progress visualization and machine-learning approach for EMG/IMU analysis. I worked on translating rehabilitation measurements into an interface that could support clinician review and decision-making.</p></section>
-<section class="panel"><h2>Technical approach</h2><div class="pipeline"><span>EMG / IMU acquisition</span><b>→</b><span>Preprocessing</span><b>→</b><span>2D pseudo-images / features</span><b>→</b><span>ML analysis</span><b>→</b><span>Clinician dashboard</span></div><p>The design report describes aligning IMU and EMG samples, converting standardized signals into grayscale pseudo-images and applying nnU-Net segmentation to identify exercise-related patterns. Statistical features were also considered for symmetry and imbalance analysis. The web prototype includes exercise selection, progress records, therapist notes, CSV import and signal visualization, with a separate patient-facing motion interface.</p></section>
-<h2 class="results">Software prototype</h2>
-<figure><img alt="Therapist dashboard rendered from the repository with anonymized built-in demonstration records. Progress bars are sample data, not clinical outcomes." loading="lazy" src="images/figure-2.png"/><figcaption>Therapist dashboard rendered from the repository with anonymized built-in demonstration records. Progress bars are sample data, not clinical outcomes.</figcaption></figure>
-<figure><img alt="Patient-facing motion studio interface, shown offline before starting a camera-based exercise session." loading="lazy" src="images/figure-3.png"/><figcaption>Patient-facing motion studio interface, shown offline before starting a camera-based exercise session.</figcaption></figure>
-<section class="panel"><h2>Results and limitations</h2><p>The team design report records an approximately 85% validation Dice score for the nnU-Net segmentation prototype during training. The uploaded software snapshot contains the dashboard implementation but does not contain the trained model or its validation data; the score has not been independently reproduced here.</p><p>The interface uses simulated data for some demonstration workflows. The project is a research and engineering prototype, not a clinically validated rehabilitation device. Its intended purpose is to support, not replace, physiotherapist judgment.</p></section>
-<p class="note">Source: BECU BioDesign, KneeSense design report (22 February 2026) and team software repository snapshot. Screenshots are local renderings of the original interface; authentication was bypassed locally for demonstration only. No live patient data or private configuration files are included.</p><footer>Faieq Shafiq · Engineering portfolio · <a href="../../index.html#projects">All projects</a></footer></main></body></html>
+      <section class="hero">
+        <div class="eyebrow">Featured project · Software team · 2026</div>
+        <img alt="KneeSense project logo" loading="lazy" src="images/figure-1.png"/>
+        <h1>KneeSense: ACL rehabilitation monitoring</h1>
+        <p class="intro">A wearable rehabilitation system designed to combine muscle activation and motion sensing with a clinician-facing dashboard to support objective assessment of exercise performance during ACL recovery.</p>
+        <div class="tags">
+          <span>Python</span>
+          <span>PyTorch / nnU-Net</span>
+          <span>Flask</span>
+          <span>HTML/CSS/JavaScript</span>
+          <span>EMG / IMU</span>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat">
+          <strong>85%</strong>
+          <span>Validation Dice score reported for the ML prototype</span>
+        </div>
+        <div class="stat">
+          <strong>3</strong>
+          <span>Muscle groups targeted for EMG sensing</span>
+        </div>
+        <div class="stat">
+          <strong>2</strong>
+          <span>Clinician and patient interfaces</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Project overview</h2>
+        <p>During late-stage ACL rehabilitation, assessments of movement quality and muscle symmetry often rely on brief clinical observations. Our multidisciplinary team designed KneeSense as an undergraduate biomedical design competition project to provide more quantitative feedback for physiotherapists. The intended system combines surface EMG and IMU sensing, signal analysis, and exercise progress visualization.</p>
+        <h3>My role — software team member</h3>
+        <p>My focus was the software side of the project: the clinician-facing dashboard, exercise progress visualization and machine-learning approach for EMG/IMU analysis. I worked on translating rehabilitation measurements into an interface that could support clinician review and decision-making.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Technical approach</h2>
+        <div class="pipeline">
+          <span>EMG / IMU acquisition</span>
+          <b>→</b>
+          <span>Preprocessing</span>
+          <b>→</b>
+          <span>2D pseudo-images / features</span>
+          <b>→</b>
+          <span>ML analysis</span>
+          <b>→</b>
+          <span>Clinician dashboard</span>
+        </div>
+        <p>The design report describes aligning IMU and EMG samples, converting standardized signals into grayscale pseudo-images and applying nnU-Net segmentation to identify exercise-related patterns. Statistical features were also considered for symmetry and imbalance analysis. The web prototype includes exercise selection, progress records, therapist notes, CSV import and signal visualization, with a separate patient-facing motion interface.</p>
+      </section>
+      <h2 class="results">Software prototype</h2>
+
+      <figure>
+        <img alt="Therapist dashboard with sample progress data." loading="lazy" src="images/figure-2.png"/>
+        <figcaption>Therapist dashboard with sample progress data.</figcaption>
+      </figure>
+
+      <figure>
+        <img alt="Patient-facing motion studio interface." loading="lazy" src="images/figure-3.png"/>
+        <figcaption>Patient-facing motion studio interface.</figcaption>
+      </figure>
+
+      <section class="panel">
+        <h2>Results</h2>
+        <p>The KneeSense design report recorded an approximately 85% validation Dice score for the nnU-Net segmentation prototype. The dashboard demonstrates exercise tracking and clinician review using sample data.</p>
+      </section>
+      <footer>
+        Faieq Shafiq · Engineering portfolio ·
+        <a href="../../index.html#projects">All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>
