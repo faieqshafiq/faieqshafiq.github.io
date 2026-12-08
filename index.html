@@ -1,4 +1,626 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Faieq Shafiq — biomedical engineering projects in medical devices, physiological modelling, signal processing and CAD."><title>Faieq Shafiq | Biomedical Engineering Portfolio</title><style>
-:root{--bg:#f5f7fc;--paper:#fff;--ink:#202c42;--muted:#53627a;--accent:#405b91;--line:#dce3ef;--blue:#e5edf9;--lavender:#eeebf8}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}a{color:var(--accent)}header{background:var(--paper);border-bottom:1px solid var(--line)}nav,main,footer{max-width:1800px;margin:auto;padding-inline:clamp(20px,3.5vw,64px)}nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px}nav a{text-decoration:none;font-weight:650}nav>a{color:var(--ink);font-size:19px}nav>div{display:flex;gap:28px;flex-wrap:wrap}nav a:hover{text-decoration:underline}.hero{position:relative;isolation:isolate;overflow:hidden;margin:30px 0 44px;padding:clamp(34px,5vw,76px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(115deg,#e2ecfa 0%,#edf0fb 58%,#eee8f7 100%)}.hero:after{content:"";position:absolute;z-index:-1;width:45%;height:160%;right:-12%;top:-35%;border-radius:50%;border:1px solid rgba(76,93,145,.12);box-shadow:0 0 0 45px rgba(255,255,255,.12),0 0 0 90px rgba(255,255,255,.1);pointer-events:none}.eyebrow{font-size:12px;color:var(--accent);font-weight:750;letter-spacing:1.2px;text-transform:uppercase}h1{font-size:clamp(44px,6vw,88px);letter-spacing:-.055em;line-height:1.02;margin:16px 0 20px}h2{font-size:clamp(26px,2.6vw,36px);line-height:1.2;letter-spacing:-.035em;margin:0 0 24px}h3{font-size:21px;line-height:1.3;margin:7px 0 10px}p{margin:0 0 14px}.lead{font-size:clamp(18px,1.6vw,23px);color:#3d4e69;max-width:850px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.button{display:inline-block;border:1px solid #9baac5;border-radius:8px;text-decoration:none;padding:11px 18px;font-weight:650;background:rgba(255,255,255,.65);color:var(--accent)}.primary{background:var(--accent);border-color:var(--accent);color:white}.button:hover{box-shadow:0 3px 12px #405b911c}.section{padding:38px 0;border-top:1px solid var(--line)}#projects{padding-top:0;border-top:0}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .18s,border-color .18s,box-shadow .18s}.card:hover,.card:focus-visible{border-color:#91a4c8;transform:translateY(-4px);box-shadow:0 10px 24px #324d8014}.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#e9eef7;border-bottom:1px solid var(--line)}.card .content{padding:clamp(18px,2vw,26px);display:flex;flex-direction:column;flex:1}.category{font-size:11px;text-transform:uppercase;letter-spacing:.85px;color:var(--accent);font-weight:700}.card p,.panel p{color:var(--muted)}.metric{font-size:15px;color:var(--accent);font-weight:750;margin-top:auto;padding-top:8px}.tech{font-size:13px;color:var(--muted);margin-top:8px}.more{color:var(--accent);font-size:14px;font-weight:650;margin-top:18px}.exp{display:grid;grid-template-columns:1fr;gap:14px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px}.exp .panel{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,1.6fr);column-gap:32px;align-items:center;border-left:4px solid #a9bada}.exp .panel p{margin:0}.exp .panel h3{margin-bottom:0}.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.skill-group{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}.skill-group h3{font-size:17px;margin:0 0 15px}.skill-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.skill-tags li{font-size:13px;font-weight:550;color:#3d5073;background:var(--blue);padding:6px 10px;border-radius:6px}.skill-group:nth-child(even) .skill-tags li{background:var(--lavender);color:#514b78}.contact-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1000px;margin:24px 0}.contact-item{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 20px;text-decoration:none;overflow-wrap:anywhere}.contact-item span{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}.contact-item strong{font-size:16px}.contact-item:hover{border-color:var(--accent)}footer{padding-top:22px;padding-bottom:34px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}@media(max-width:1000px){.cards,.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.cards,.skills-grid,.contact-links,.exp .panel{grid-template-columns:1fr}.exp .panel{row-gap:12px}.hero{margin:20px 0 32px;padding:32px 22px}.section{padding:28px 0}nav{align-items:flex-start;flex-direction:column;gap:12px}nav>div{gap:16px}.cards{gap:16px}.hero:after{display:none}}
-</style></head><body><header><nav><a href="index.html">Faieq Shafiq</a><div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></header><main><section class="hero"><div class="eyebrow">Biomedical engineering · Toronto Metropolitan University</div><h1>Faieq Shafiq</h1><p class="lead">Biomedical engineering student interested in medical device research and development, with hands-on experience in physiological modelling, machine learning, embedded systems and engineering design.</p><div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button" href="https://www.linkedin.com/in/faieqshafiq">LinkedIn</a><a class="button" href="#contact">Contact me</a></div></section><section class="section" id="projects"><h2>Projects</h2><div class="cards"><a class="card" href="projects/windkessel/index.html"><img src="assets/windkessel.jpg" alt="Windkessel PINN project visual" loading="lazy"><div class="content"><div class="category">Capstone · 2026–27</div><h3>Windkessel PINN</h3><p>Cardiovascular modelling with physics-informed neural networks.</p><div class="metric">0.39 mmHg median pressure RMSE</div><div class="tech">Python · PyTorch · Streamlit</div><div class="more">View project →</div></div></a><a class="card" href="projects/ecg/index.html"><img src="assets/ecg.jpg" alt="ECG signal acquisition project visual" loading="lazy"><div class="content"><div class="category">ECG hardware &amp; software</div><h3>ECG signal acquisition</h3><p>Designed and built a three-electrode ECG prototype with real-time waveform and heart-rate monitoring.</p><div class="metric">500 Hz acquisition</div><div class="tech">Arduino · LabVIEW · Analog circuits</div><div class="more">View project →</div></div></a><a class="card" href="projects/kneesense/index.html"><img src="assets/kneesense.jpg" alt="KneeSense project visual" loading="lazy"><div class="content"><div class="category">True North · BECU BioDesign</div><h3>KneeSense</h3><p>Wearable rehabilitation sensing and clinician-facing software for ACL recovery.</p><div class="metric">85% validation Dice (reported)</div><div class="tech">Python · Flask · EMG/IMU</div><div class="more">View project →</div></div></a><a class="card" href="projects/brain_shift/index.html"><img src="assets/brain_shift.svg" alt="Brain shift correction project visual" loading="lazy"><div class="content"><div class="category">BMEC 2025 · 2nd place</div><h3>Brain shift correction</h3><p>Proposed multimodal correction of intraoperative brain deformation.</p><div class="metric">2nd place</div><div class="tech">FEM · Stereovision · iUS</div><div class="more">View project →</div></div></a><a class="card" href="projects/ultrasound/index.html"><img src="assets/ultrasound.jpg" alt="Microbubble harmonic imaging project visual" loading="lazy"><div class="content"><div class="category">BMEC 2024 · 3rd place</div><h3>Microbubble harmonic imaging</h3><p>Research proposal for contrast-enhanced ultrasound and harmonic separation.</p><div class="metric">3rd place</div><div class="tech">Ultrasound · Signal processing</div><div class="more">View project →</div></div></a><a class="card" href="projects/hyperion/index.html"><img src="assets/hyperion.jpg" alt="Hyperion rocket project visual" loading="lazy"><div class="content"><div class="category">MARS · Model rocketry</div><h3>Hyperion rocket</h3><p>Team CAD, manufacturing and flight analysis of a competition model rocket.</p><div class="metric">209.7 m measured apogee</div><div class="tech">Onshape · CAD · Telemetry</div><div class="more">View project →</div></div></a></div></section><section class="section" id="experience"><div class="eyebrow">Leadership &amp; experience</div><h2>Beyond the classroom</h2><div class="exp"><article class="panel"><div><div class="category">Nov–Dec 2026 · Riipen Labs</div><h3>Project Lead · Herb Immortal Inc.</h3></div><p>Coordinated a team researching trust, practitioner discovery and onboarding for an AI-assisted healthcare platform, and presenting product recommendations.</p></article><article class="panel"><div><div class="category">Toronto Metropolitan University</div><h3>Biomedical Engineering Representative</h3></div><p>Supported recruitment events, answered prospective students’ questions and represented the biomedical engineering program.</p></article><article class="panel"><div><div class="category">First Year Engineering Office</div><h3>First Year Ambassador</h3></div><p>Supported incoming engineering students through mentorship, orientation and academic guidance.</p></article></div></section><section class="section" id="skills"><h2>Technical skills</h2><div class="skills-grid"><article class="skill-group"><h3>Programming &amp; development</h3><ul class="skill-tags"><li>Python</li><li>C/C++</li><li>MATLAB</li><li>Git</li></ul></article><article class="skill-group"><h3>Machine learning &amp; data</h3><ul class="skill-tags"><li>PyTorch</li><li>SciPy</li><li>Data analysis</li><li>Signal processing</li></ul></article><article class="skill-group"><h3>Embedded systems &amp; electronics</h3><ul class="skill-tags"><li>Arduino</li><li>ESP32</li><li>Analog circuit design</li><li>Data acquisition</li></ul></article><article class="skill-group"><h3>CAD &amp; mechanical design</h3><ul class="skill-tags"><li>Onshape</li><li>SolidWorks</li><li>3D modelling</li><li>Prototyping</li></ul></article><article class="skill-group"><h3>Software interfaces</h3><ul class="skill-tags"><li>LabVIEW</li><li>Streamlit</li><li>Flask</li></ul></article><article class="skill-group"><h3>Engineering methods</h3><ul class="skill-tags"><li>Physiological modelling</li><li>DFMEA</li><li>Verification &amp; validation</li><li>Technical documentation</li></ul></article></div></section><section class="section" id="contact"><h2>Contact</h2><p>Open to opportunities in biomedical engineering, medical device R&amp;D and engineering design.</p><div class="contact-links"><a class="contact-item" href="mailto:momenfaieq@gmail.com"><span>Personal email</span><strong>momenfaieq@gmail.com</strong></a><a class="contact-item" href="mailto:momen.shafiq@torontomu.ca"><span>University email</span><strong>momen.shafiq@torontomu.ca</strong></a></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/faieqshafiq">Connect on LinkedIn</a><a class="button" href="https://github.com/faieqshafiq">GitHub</a></div></section></main><footer>Faieq Shafiq · Engineering portfolio</footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Faieq Shafiq — biomedical engineering projects in medical devices, physiological modelling, signal processing and CAD.">
+    <title>Faieq Shafiq | Biomedical Engineering Portfolio</title>
+    <style>
+      :root {
+        --bg:#f5f7fc;
+        --paper:#fff;
+        --ink:#202c42;
+        --muted:#53627a;
+        --accent:#405b91;
+        --line:#dce3ef;
+        --blue:#e5edf9;
+        --lavender:#eeebf8
+      }
+
+      * {
+        box-sizing:border-box
+      }
+
+      html {
+        scroll-behavior:smooth;
+        scroll-padding-top:24px
+      }
+
+      body {
+        margin:0;
+        font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        background:var(--bg);
+        color:var(--ink)
+      }
+
+      a {
+        color:var(--accent)
+      }
+
+      header {
+        background:var(--paper);
+        border-bottom:1px solid var(--line)
+      }
+
+      nav,main,footer {
+        max-width:1800px;
+        margin:auto;
+        padding-inline:clamp(20px,3.5vw,64px)
+      }
+
+      nav {
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap:20px;
+        padding-top:20px;
+        padding-bottom:20px
+      }
+
+      nav a {
+        text-decoration:none;
+        font-weight:650
+      }
+
+      nav>a {
+        color:var(--ink);
+        font-size:19px
+      }
+
+      nav>div {
+        display:flex;
+        gap:28px;
+        flex-wrap:wrap
+      }
+
+      nav a:hover {
+        text-decoration:underline
+      }
+
+      .hero {
+        position:relative;
+        isolation:isolate;
+        overflow:hidden;
+        margin:30px 0 44px;
+        padding:clamp(34px,5vw,76px);
+        border:1px solid var(--line);
+        border-radius:18px;
+        background:linear-gradient(115deg,#e2ecfa 0%,#edf0fb 58%,#eee8f7 100%)
+      }
+
+      .hero:after {
+        content:"";
+        position:absolute;
+        z-index:-1;
+        width:45%;
+        height:160%;
+        right:-12%;
+        top:-35%;
+        border-radius:50%;
+        border:1px solid rgba(76,93,145,.12);
+        box-shadow:0 0 0 45px rgba(255,255,255,.12),0 0 0 90px rgba(255,255,255,.1);
+        pointer-events:none
+      }
+
+      .eyebrow {
+        font-size:12px;
+        color:var(--accent);
+        font-weight:750;
+        letter-spacing:1.2px;
+        text-transform:uppercase
+      }
+
+      h1 {
+        font-size:clamp(44px,6vw,88px);
+        letter-spacing:-.055em;
+        line-height:1.02;
+        margin:16px 0 20px
+      }
+
+      h2 {
+        font-size:clamp(26px,2.6vw,36px);
+        line-height:1.2;
+        letter-spacing:-.035em;
+        margin:0 0 24px
+      }
+
+      h3 {
+        font-size:21px;
+        line-height:1.3;
+        margin:7px 0 10px
+      }
+
+      p {
+        margin:0 0 14px
+      }
+
+      .lead {
+        font-size:clamp(18px,1.6vw,23px);
+        color:#3d4e69;
+        max-width:850px
+      }
+
+      .actions {
+        display:flex;
+        gap:12px;
+        flex-wrap:wrap;
+        margin-top:24px
+      }
+
+      .button {
+        display:inline-block;
+        border:1px solid #9baac5;
+        border-radius:8px;
+        text-decoration:none;
+        padding:11px 18px;
+        font-weight:650;
+        background:rgba(255,255,255,.65);
+        color:var(--accent)
+      }
+
+      .primary {
+        background:var(--accent);
+        border-color:var(--accent);
+        color:white
+      }
+
+      .button:hover {
+        box-shadow:0 3px 12px #405b911c
+      }
+
+      .section {
+        padding:38px 0;
+        border-top:1px solid var(--line)
+      }
+
+      #projects {
+        padding-top:0;
+        border-top:0
+      }
+
+      .cards {
+        display:grid;
+        grid-template-columns:repeat(3,minmax(0,1fr));
+        gap:24px
+      }
+
+      .card {
+        display:flex;
+        flex-direction:column;
+        background:var(--paper);
+        border:1px solid var(--line);
+        border-radius:14px;
+        overflow:hidden;
+        text-decoration:none;
+        color:inherit;
+        transition:transform .18s,border-color .18s,box-shadow .18s
+      }
+
+      .card:hover,.card:focus-visible {
+        border-color:#91a4c8;
+        transform:translateY(-4px);
+        box-shadow:0 10px 24px #324d8014
+      }
+
+      .card img {
+        display:block;
+        width:100%;
+        aspect-ratio:16/9;
+        object-fit:contain;
+        background:#e9eef7;
+        border-bottom:1px solid var(--line)
+      }
+
+      .card .content {
+        padding:clamp(18px,2vw,26px);
+        display:flex;
+        flex-direction:column;
+        flex:1
+      }
+
+      .category {
+        font-size:11px;
+        text-transform:uppercase;
+        letter-spacing:.85px;
+        color:var(--accent);
+        font-weight:700
+      }
+
+      .card p,.panel p {
+        color:var(--muted)
+      }
+
+      .metric {
+        font-size:15px;
+        color:var(--accent);
+        font-weight:750;
+        margin-top:auto;
+        padding-top:8px
+      }
+
+      .tech {
+        font-size:13px;
+        color:var(--muted);
+        margin-top:8px
+      }
+
+      .more {
+        color:var(--accent);
+        font-size:14px;
+        font-weight:650;
+        margin-top:18px
+      }
+
+      .exp {
+        display:grid;
+        grid-template-columns:1fr;
+        gap:14px
+      }
+
+      .panel {
+        background:var(--paper);
+        border:1px solid var(--line);
+        border-radius:12px;
+        padding:24px
+      }
+
+      .exp .panel {
+        display:grid;
+        grid-template-columns:minmax(220px,1fr) minmax(0,1.6fr);
+        column-gap:32px;
+        align-items:center;
+        border-left:4px solid #a9bada
+      }
+
+      .exp .panel p {
+        margin:0
+      }
+
+      .exp .panel h3 {
+        margin-bottom:0
+      }
+
+      .skills-grid {
+        display:grid;
+        grid-template-columns:repeat(3,minmax(0,1fr));
+        gap:16px
+      }
+
+      .skill-group {
+        background:var(--paper);
+        border:1px solid var(--line);
+        border-radius:12px;
+        padding:22px
+      }
+
+      .skill-group h3 {
+        font-size:17px;
+        margin:0 0 15px
+      }
+
+      .skill-tags {
+        list-style:none;
+        margin:0;
+        padding:0;
+        display:flex;
+        flex-wrap:wrap;
+        gap:8px
+      }
+
+      .skill-tags li {
+        font-size:13px;
+        font-weight:550;
+        color:#3d5073;
+        background:var(--blue);
+        padding:6px 10px;
+        border-radius:6px
+      }
+
+      .skill-group:nth-child(even) .skill-tags li {
+        background:var(--lavender);
+        color:#514b78
+      }
+
+      .contact-links {
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:14px;
+        max-width:1000px;
+        margin:24px 0
+      }
+
+      .contact-item {
+        background:var(--paper);
+        border:1px solid var(--line);
+        border-radius:10px;
+        padding:16px 20px;
+        text-decoration:none;
+        overflow-wrap:anywhere
+      }
+
+      .contact-item span {
+        display:block;
+        font-size:12px;
+        color:var(--muted);
+        margin-bottom:4px
+      }
+
+      .contact-item strong {
+        font-size:16px
+      }
+
+      .contact-item:hover {
+        border-color:var(--accent)
+      }
+
+      footer {
+        padding-top:22px;
+        padding-bottom:34px;
+        color:var(--muted);
+        font-size:13px;
+        border-top:1px solid var(--line)
+      }
+
+      a:focus-visible {
+        outline:3px solid var(--accent);
+        outline-offset:4px
+      }
+
+      @media(max-width:1000px) {
+        .cards,.skills-grid {
+          grid-template-columns:repeat(2,minmax(0,1fr))
+        }
+      }
+
+      @media(max-width:640px) {
+        .cards,.skills-grid,.contact-links,.exp .panel {
+          grid-template-columns:1fr
+        }
+        .exp .panel {
+          row-gap:12px
+        }
+        .hero {
+          margin:20px 0 32px;
+          padding:32px 22px
+        }
+        .section {
+          padding:28px 0
+        }
+        nav {
+          align-items:flex-start;
+          flex-direction:column;
+          gap:12px
+        }
+        nav>div {
+          gap:16px
+        }
+        .cards {
+          gap:16px
+        }
+        .hero:after {
+          display:none
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Faieq Shafiq</a>
+        <div>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+
+      <section class="hero">
+        <div class="eyebrow">Biomedical engineering · Toronto Metropolitan University</div>
+        <h1>Faieq Shafiq</h1>
+        <p class="lead">Biomedical engineering student interested in medical device research and development, with hands-on experience in physiological modelling, machine learning, embedded systems and engineering design.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button" href="https://www.linkedin.com/in/faieqshafiq">LinkedIn</a>
+          <a class="button" href="#contact">Contact me</a>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <h2>Projects</h2>
+        <div class="cards">
+
+          <a class="card" href="projects/windkessel/index.html">
+            <img src="assets/windkessel.jpg" alt="Windkessel PINN project visual" loading="lazy">
+            <div class="content">
+              <div class="category">Capstone · 2026–27</div>
+              <h3>Windkessel PINN</h3>
+              <p>Cardiovascular modelling with physics-informed neural networks.</p>
+              <div class="metric">0.39 mmHg median pressure RMSE</div>
+              <div class="tech">Python · PyTorch · Streamlit</div>
+              <div class="more">View project →</div>
+            </div>
+          </a>
+
+          <a class="card" href="projects/ecg/index.html">
+            <img src="assets/ecg.jpg" alt="ECG signal acquisition project visual" loading="lazy">
+            <div class="content">
+              <div class="category">ECG hardware &amp; software</div>
+              <h3>ECG signal acquisition</h3>
+              <p>Designed and built a three-electrode ECG prototype with real-time waveform and heart-rate monitoring.</p>
+              <div class="metric">500 Hz acquisition</div>
+              <div class="tech">Arduino · LabVIEW · Analog circuits</div>
+              <div class="more">View project →</div>
+            </div>
+          </a>
+
+          <a class="card" href="projects/kneesense/index.html">
+            <img src="assets/kneesense.jpg" alt="KneeSense project visual" loading="lazy">
+            <div class="content">
+              <div class="category">True North · BECU BioDesign</div>
+              <h3>KneeSense</h3>
+              <p>Wearable rehabilitation sensing and clinician-facing software for ACL recovery.</p>
+              <div class="metric">85% validation Dice (reported)</div>
+              <div class="tech">Python · Flask · EMG/IMU</div>
+              <div class="more">View project →</div>
+            </div>
+          </a>
+
+          <a class="card" href="projects/brain_shift/index.html">
+            <img src="assets/brain_shift.svg" alt="Brain shift correction project visual" loading="lazy">
+            <div class="content">
+              <div class="category">BMEC 2025 · 2nd place</div>
+              <h3>Brain shift correction</h3>
+              <p>Proposed multimodal correction of intraoperative brain deformation.</p>
+              <div class="metric">2nd place</div>
+              <div class="tech">FEM · Stereovision · iUS</div>
+              <div class="more">View project →</div>
+            </div>
+          </a>
+
+          <a class="card" href="projects/ultrasound/index.html">
+            <img src="assets/ultrasound.jpg" alt="Microbubble harmonic imaging project visual" loading="lazy">
+            <div class="content">
+              <div class="category">BMEC 2024 · 3rd place</div>
+              <h3>Microbubble harmonic imaging</h3>
+              <p>Research proposal for contrast-enhanced ultrasound and harmonic separation.</p>
+              <div class="metric">3rd place</div>
+              <div class="tech">Ultrasound · Signal processing</div>
+              <div class="more">View project →</div>
+            </div>
+          </a>
+
+          <a class="card" href="projects/hyperion/index.html">
+            <img src="assets/hyperion.jpg" alt="Hyperion rocket project visual" loading="lazy">
+            <div class="content">
+              <div class="category">MARS · Model rocketry</div>
+              <h3>Hyperion rocket</h3>
+              <p>Team CAD, manufacturing and flight analysis of a competition model rocket.</p>
+              <div class="metric">209.7 m measured apogee</div>
+              <div class="tech">Onshape · CAD · Telemetry</div>
+              <div class="more">View project →</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="eyebrow">Leadership &amp; experience</div>
+        <h2>Beyond the classroom</h2>
+        <div class="exp">
+
+          <article class="panel">
+            <div>
+              <div class="category">Nov–Dec 2026 · Riipen Labs</div>
+              <h3>Project Lead · Herb Immortal Inc.</h3>
+            </div>
+            <p>Coordinated a team researching trust, practitioner discovery and onboarding for an AI-assisted healthcare platform, and presenting product recommendations.</p>
+          </article>
+
+          <article class="panel">
+            <div>
+              <div class="category">Toronto Metropolitan University</div>
+              <h3>Biomedical Engineering Representative</h3>
+            </div>
+            <p>Supported recruitment events, answered prospective students’ questions and represented the biomedical engineering program.</p>
+          </article>
+
+          <article class="panel">
+            <div>
+              <div class="category">First Year Engineering Office</div>
+              <h3>First Year Ambassador</h3>
+            </div>
+            <p>Supported incoming engineering students through mentorship, orientation and academic guidance.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <h2>Technical skills</h2>
+        <div class="skills-grid">
+
+          <article class="skill-group">
+            <h3>Programming &amp; development</h3>
+            <ul class="skill-tags">
+              <li>Python</li>
+              <li>C/C++</li>
+              <li>MATLAB</li>
+              <li>Git</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Machine learning &amp; data</h3>
+            <ul class="skill-tags">
+              <li>PyTorch</li>
+              <li>SciPy</li>
+              <li>Data analysis</li>
+              <li>Signal processing</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Embedded systems &amp; electronics</h3>
+            <ul class="skill-tags">
+              <li>Arduino</li>
+              <li>ESP32</li>
+              <li>Analog circuit design</li>
+              <li>Data acquisition</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>CAD &amp; mechanical design</h3>
+            <ul class="skill-tags">
+              <li>Onshape</li>
+              <li>SolidWorks</li>
+              <li>3D modelling</li>
+              <li>Prototyping</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Software interfaces</h3>
+            <ul class="skill-tags">
+              <li>LabVIEW</li>
+              <li>Streamlit</li>
+              <li>Flask</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Engineering methods</h3>
+            <ul class="skill-tags">
+              <li>Physiological modelling</li>
+              <li>DFMEA</li>
+              <li>Verification &amp; validation</li>
+              <li>Technical documentation</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <h2>Contact</h2>
+        <p>Open to opportunities in biomedical engineering, medical device R&amp;D and engineering design.</p>
+        <div class="contact-links">
+          <a class="contact-item" href="mailto:momenfaieq@gmail.com">
+            <span>Personal email</span>
+            <strong>momenfaieq@gmail.com</strong>
+          </a>
+          <a class="contact-item" href="mailto:momen.shafiq@torontomu.ca">
+            <span>University email</span>
+            <strong>momen.shafiq@torontomu.ca</strong>
+          </a>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="https://www.linkedin.com/in/faieqshafiq">Connect on LinkedIn</a>
+          <a class="button" href="https://github.com/faieqshafiq">GitHub</a>
+        </div>
+      </section>
+    </main>
+    <footer>Faieq Shafiq · Engineering portfolio</footer>
+  </body>
+</html>
